@@ -1,470 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T15:58:50.779019+00:00",
+  "generatedAt": "2027-01-01T06:44:19.637412+00:00",
   "years": [
-    2026,
-    2027
+    2027,
+    2028
   ],
   "sourceUrl": "https://calendar.google.com/calendar/ical/en.indian%23holiday%40group.v.calendar.google.com/public/basic.ics",
   "events": [
-    {
-      "id": "338c7a7f94e2fd532e2a",
-      "date": "2026-01-01",
-      "name": "New Year's Day",
-      "tentative": false,
-      "wish": "Happy New Year!",
-      "priority": 100
-    },
-    {
-      "id": "5b903ca72db770849b5b",
-      "date": "2026-01-03",
-      "name": "Hazarat Ali's Birthday",
-      "tentative": false,
-      "wish": "Warm wishes on Hazrat Ali Jayanti!",
-      "priority": 75
-    },
-    {
-      "id": "9f62feb8f9ecbb5ae4f0",
-      "date": "2026-01-14",
-      "name": "Makar Sankranti",
-      "tentative": false,
-      "wish": "Happy Makar Sankranti!",
-      "priority": 90
-    },
-    {
-      "id": "74872b3e1b22e69448bc",
-      "date": "2026-01-14",
-      "name": "Pongal",
-      "tentative": false,
-      "wish": "Happy Pongal!",
-      "priority": 80
-    },
-    {
-      "id": "de36677e778d7c515ee5",
-      "date": "2026-01-23",
-      "name": "Vasant Panchami",
-      "tentative": false,
-      "wish": "Happy Saraswati Puja!",
-      "priority": 90
-    },
-    {
-      "id": "89a7d90cdaf387f12596",
-      "date": "2026-01-26",
-      "name": "Republic Day",
-      "tentative": false,
-      "wish": "Happy Republic Day!",
-      "priority": 95
-    },
-    {
-      "id": "e887e0e87ebc1aca6d6c",
-      "date": "2026-02-01",
-      "name": "Guru Ravidas Jayanti",
-      "tentative": false,
-      "wish": "Warm wishes on Guru Ravidas Jayanti!",
-      "priority": 85
-    },
-    {
-      "id": "29f11c9f0c3aa7b6dfa4",
-      "date": "2026-02-12",
-      "name": "Maharishi Dayanand Saraswati Jayanti",
-      "tentative": false,
-      "wish": "Honouring Maharishi Dayanand Saraswati.",
-      "priority": 75
-    },
-    {
-      "id": "91ce7139f42c1f3e8658",
-      "date": "2026-02-15",
-      "name": "Maha Shivaratri",
-      "tentative": false,
-      "wish": "Happy Maha Shivaratri!",
-      "priority": 90
-    },
-    {
-      "id": "a164dc7db9a2f7999367",
-      "date": "2026-02-19",
-      "name": "Ramadan Start",
-      "tentative": false,
-      "wish": "Ramadan Mubarak!",
-      "priority": 90
-    },
-    {
-      "id": "a477d2b26598da736a2d",
-      "date": "2026-02-19",
-      "name": "Shivaji Jayanti",
-      "tentative": false,
-      "wish": "Honouring Chhatrapati Shivaji Maharaj.",
-      "priority": 80
-    },
-    {
-      "id": "e26c939c403a7de9ed03",
-      "date": "2026-03-03",
-      "name": "Holika Dahana",
-      "tentative": false,
-      "wish": "Happy Holika Dahan!",
-      "priority": 85
-    },
-    {
-      "id": "385c114acb19f858ef31",
-      "date": "2026-03-04",
-      "name": "Holi",
-      "tentative": false,
-      "wish": "Happy Holi!",
-      "priority": 100
-    },
-    {
-      "id": "29f8bd0d2deaac87a034",
-      "date": "2026-03-19",
-      "name": "Cheti Chand",
-      "tentative": false,
-      "wish": "Happy Cheti Chand!",
-      "priority": 85
-    },
-    {
-      "id": "52892551e0e730352e15",
-      "date": "2026-03-19",
-      "name": "Gudi Padwa",
-      "tentative": false,
-      "wish": "Happy Gudi Padwa!",
-      "priority": 80
-    },
-    {
-      "id": "b13237cd8fef5ee49ff7",
-      "date": "2026-03-19",
-      "name": "Ugadi",
-      "tentative": false,
-      "wish": "Happy Ugadi!",
-      "priority": 80
-    },
-    {
-      "id": "cf9519d8fe4d1615db2f",
-      "date": "2026-03-20",
-      "name": "Jamat Ul-Vida",
-      "tentative": false,
-      "wish": "Wishing you peace this Jamat Ul-Vida.",
-      "priority": 75
-    },
-    {
-      "id": "715573e0f24fe28a1c7a",
-      "date": "2026-03-21",
-      "name": "Ramzan Id",
-      "tentative": false,
-      "wish": "Eid Mubarak!",
-      "priority": 100
-    },
-    {
-      "id": "a597aa657d584fc1bbe9",
-      "date": "2026-03-26",
-      "name": "Rama Navami",
-      "tentative": false,
-      "wish": "Happy Ram Navami!",
-      "priority": 90
-    },
-    {
-      "id": "8d2d1865e45613a935bd",
-      "date": "2026-03-31",
-      "name": "Mahavir Jayanti",
-      "tentative": false,
-      "wish": "Happy Mahavir Jayanti!",
-      "priority": 90
-    },
-    {
-      "id": "b9e0f9195d3d8eb18a9a",
-      "date": "2026-04-03",
-      "name": "Good Friday",
-      "tentative": false
-    },
-    {
-      "id": "871d913ddd5cd5215f96",
-      "date": "2026-04-14",
-      "name": "Ambedkar Jayanti",
-      "tentative": false,
-      "wish": "Honouring Dr. B. R. Ambedkar.",
-      "priority": 85
-    },
-    {
-      "id": "ff2c1593b6181ae71477",
-      "date": "2026-04-14",
-      "name": "Mesadi",
-      "tentative": false,
-      "wish": "Happy Tamil New Year!",
-      "priority": 80
-    },
-    {
-      "id": "2b45774d53660d86339e",
-      "date": "2026-04-14",
-      "name": "Vaisakhi",
-      "tentative": false,
-      "wish": "Happy Baisakhi!",
-      "priority": 85
-    },
-    {
-      "id": "718c22e210cac9d93dff",
-      "date": "2026-04-14",
-      "name": "Vishu",
-      "tentative": false,
-      "wish": "Happy Vishu!",
-      "priority": 80
-    },
-    {
-      "id": "f735c706f0827e3fefe2",
-      "date": "2026-04-15",
-      "name": "Bahag Bihu (Assam)",
-      "tentative": false,
-      "wish": "Happy Bohag Bihu!",
-      "priority": 85
-    },
-    {
-      "id": "a2e172d2f120873e043b",
-      "date": "2026-04-15",
-      "name": "Vaisakhadi (Bengal)",
-      "tentative": false,
-      "wish": "Shubho Noboborsho!",
-      "priority": 85
-    },
-    {
-      "id": "7b6f3b1dd572ff2e8366",
-      "date": "2026-05-01",
-      "name": "Buddha Purnima",
-      "tentative": false,
-      "wish": "Happy Buddha Purnima!",
-      "priority": 90
-    },
-    {
-      "id": "21a7a42d4c7d7b591397",
-      "date": "2026-05-09",
-      "name": "Birthday of Rabindranath",
-      "tentative": false,
-      "wish": "Celebrating Rabindranath Tagore.",
-      "priority": 75
-    },
-    {
-      "id": "e91e111b19eb4277f798",
-      "date": "2026-05-28",
-      "name": "Bakrid",
-      "tentative": false,
-      "wish": "Eid Mubarak!",
-      "priority": 100
-    },
-    {
-      "id": "f773d190a7f0aeb28aa3",
-      "date": "2026-06-26",
-      "name": "Muharram/Ashura",
-      "tentative": false
-    },
-    {
-      "id": "03e47a8ce00fab7d56b7",
-      "date": "2026-07-16",
-      "name": "Rath Yatra",
-      "tentative": false,
-      "wish": "Happy Rath Yatra!",
-      "priority": 95
-    },
-    {
-      "id": "b0b1823af8eb8a88ea49",
-      "date": "2026-08-15",
-      "name": "Independence Day",
-      "tentative": false,
-      "wish": "Happy Independence Day!",
-      "priority": 95
-    },
-    {
-      "id": "c81c729c99ea0f3f1938",
-      "date": "2026-08-15",
-      "name": "Parsi New Year",
-      "tentative": false,
-      "wish": "Happy Parsi New Year!",
-      "priority": 85
-    },
-    {
-      "id": "149f1a0c508cf9eb27c1",
-      "date": "2026-08-26",
-      "name": "Milad un-Nabi",
-      "tentative": false,
-      "wish": "Eid Milad-un-Nabi Mubarak!",
-      "priority": 90
-    },
-    {
-      "id": "ca5de3acdfa9d1bf822e",
-      "date": "2026-08-26",
-      "name": "Onam",
-      "tentative": false,
-      "wish": "Happy Onam!",
-      "priority": 90
-    },
-    {
-      "id": "8f14ecd6d8c67362a134",
-      "date": "2026-08-28",
-      "name": "Raksha Bandhan",
-      "tentative": false,
-      "wish": "Happy Raksha Bandhan!",
-      "priority": 90
-    },
-    {
-      "id": "b20c24520251ed3e6592",
-      "date": "2026-09-04",
-      "name": "Janmashtami",
-      "tentative": false,
-      "wish": "Happy Janmashtami!",
-      "priority": 90
-    },
-    {
-      "id": "1c6ab8e4dc128c9c23a7",
-      "date": "2026-09-04",
-      "name": "Janmashtami (Smarta)",
-      "tentative": false,
-      "wish": "Happy Janmashtami!",
-      "priority": 80
-    },
-    {
-      "id": "90261a168402fd37a158",
-      "date": "2026-09-14",
-      "name": "Ganesh Chaturthi",
-      "tentative": false,
-      "wish": "Happy Ganesh Chaturthi!",
-      "priority": 90
-    },
-    {
-      "id": "fb3031e492ae80e4e08d",
-      "date": "2026-10-02",
-      "name": "Mahatma Gandhi Jayanti",
-      "tentative": false,
-      "wish": "Honouring Gandhi's message of peace.",
-      "priority": 85
-    },
-    {
-      "id": "b99010e486bb272dbc24",
-      "date": "2026-10-11",
-      "name": "First Day of Sharad Navratri",
-      "tentative": false,
-      "wish": "Happy Navratri!",
-      "priority": 85
-    },
-    {
-      "id": "3c68dd6b15f046785b43",
-      "date": "2026-10-17",
-      "name": "First Day of Durga Puja Festivities",
-      "tentative": false,
-      "wish": "Happy Durga Puja!",
-      "priority": 85
-    },
-    {
-      "id": "78be13a87021180b2ac5",
-      "date": "2026-10-18",
-      "name": "Maha Saptami",
-      "tentative": false,
-      "wish": "Happy Durga Puja!",
-      "priority": 85
-    },
-    {
-      "id": "d32937357eb2b25dbcee",
-      "date": "2026-10-19",
-      "name": "Maha Ashtami",
-      "tentative": false,
-      "wish": "Happy Durga Puja!",
-      "priority": 85
-    },
-    {
-      "id": "3e335b4e51f889a62909",
-      "date": "2026-10-20",
-      "name": "Dussehra",
-      "tentative": false,
-      "wish": "Happy Dussehra!",
-      "priority": 95
-    },
-    {
-      "id": "ba9e19e86a727270953b",
-      "date": "2026-10-26",
-      "name": "Maharishi Valmiki Jayanti",
-      "tentative": false,
-      "wish": "Warm wishes on Valmiki Jayanti!",
-      "priority": 80
-    },
-    {
-      "id": "11e3ac74ce537e524a58",
-      "date": "2026-10-29",
-      "name": "Karaka Chaturthi",
-      "tentative": false,
-      "wish": "Happy Karwa Chauth!",
-      "priority": 85
-    },
-    {
-      "id": "29e520257bc26d693dc5",
-      "date": "2026-11-08",
-      "name": "Diwali/Deepavali",
-      "tentative": false,
-      "wish": "Happy Diwali!",
-      "priority": 100
-    },
-    {
-      "id": "564c602b11e97a884f33",
-      "date": "2026-11-08",
-      "name": "Naraka Chaturdasi",
-      "tentative": false,
-      "wish": "Happy Naraka Chaturdashi!",
-      "priority": 85
-    },
-    {
-      "id": "f00857bbda36c8d49cc6",
-      "date": "2026-11-09",
-      "name": "Govardhan Puja",
-      "tentative": false,
-      "wish": "Happy Govardhan Puja!",
-      "priority": 80
-    },
-    {
-      "id": "0c768f5c9cb321fd40c3",
-      "date": "2026-11-11",
-      "name": "Bhai Duj",
-      "tentative": false,
-      "wish": "Happy Bhai Duj!",
-      "priority": 90
-    },
-    {
-      "id": "fefd44a5a73c95deb9d1",
-      "date": "2026-11-15",
-      "name": "Chhat Puja (Pratihar Sashthi/Surya Sashthi)",
-      "tentative": false,
-      "wish": "Happy Chhath Puja!",
-      "priority": 90
-    },
-    {
-      "id": "231176478628e79ab0fb",
-      "date": "2026-11-24",
-      "name": "Guru Nanak Jayanti",
-      "tentative": false,
-      "wish": "Happy Gurpurab!",
-      "priority": 90
-    },
-    {
-      "id": "781a2f5a4f9fee59591c",
-      "date": "2026-11-24",
-      "name": "Guru Tegh Bahadur's Martyrdom Day",
-      "tentative": false
-    },
-    {
-      "id": "f728c01f0c9a26aa6017",
-      "date": "2026-12-23",
-      "name": "Hazarat Ali's Birthday",
-      "tentative": false,
-      "wish": "Warm wishes on Hazrat Ali Jayanti!",
-      "priority": 75
-    },
-    {
-      "id": "67bd2825e08bfcc98662",
-      "date": "2026-12-24",
-      "name": "Christmas Eve",
-      "tentative": false,
-      "wish": "Merry Christmas Eve!",
-      "priority": 85
-    },
-    {
-      "id": "46dd046f9ddecfd01457",
-      "date": "2026-12-25",
-      "name": "Christmas",
-      "tentative": false,
-      "wish": "Merry Christmas!",
-      "priority": 100
-    },
     {
       "id": "52b73aeefd690c700f5d",
       "date": "2027-01-01",
@@ -942,6 +484,296 @@
     {
       "id": "88ef1609f8c94c911417",
       "date": "2027-12-25",
+      "name": "Christmas",
+      "tentative": false,
+      "wish": "Merry Christmas!",
+      "priority": 100
+    },
+    {
+      "id": "606a9581278294a65854",
+      "date": "2028-01-01",
+      "name": "New Year's Day",
+      "tentative": false,
+      "wish": "Happy New Year!",
+      "priority": 100
+    },
+    {
+      "id": "900a5a80c258e071d5d8",
+      "date": "2028-01-15",
+      "name": "Makar Sankranti",
+      "tentative": false,
+      "wish": "Happy Makar Sankranti!",
+      "priority": 90
+    },
+    {
+      "id": "df8834d96149274984e5",
+      "date": "2028-01-15",
+      "name": "Pongal",
+      "tentative": false,
+      "wish": "Happy Pongal!",
+      "priority": 80
+    },
+    {
+      "id": "eb24769f4a77b5e41bc2",
+      "date": "2028-01-26",
+      "name": "Republic Day",
+      "tentative": false,
+      "wish": "Happy Republic Day!",
+      "priority": 95
+    },
+    {
+      "id": "279bd877a3abb5b238ef",
+      "date": "2028-01-29",
+      "name": "Ramadan Start (tentative)",
+      "tentative": true,
+      "wish": "Ramadan Mubarak!",
+      "priority": 90
+    },
+    {
+      "id": "89951f069c5fe7bd53bf",
+      "date": "2028-01-31",
+      "name": "Vasant Panchami",
+      "tentative": false,
+      "wish": "Happy Saraswati Puja!",
+      "priority": 90
+    },
+    {
+      "id": "be3be1fc0e98caec9bd1",
+      "date": "2028-02-19",
+      "name": "Shivaji Jayanti",
+      "tentative": false,
+      "wish": "Honouring Chhatrapati Shivaji Maharaj.",
+      "priority": 80
+    },
+    {
+      "id": "ec5d3aa6d317b085707b",
+      "date": "2028-02-23",
+      "name": "Maha Shivaratri",
+      "tentative": false,
+      "wish": "Happy Maha Shivaratri!",
+      "priority": 90
+    },
+    {
+      "id": "3477cf56845cb4cb7c6f",
+      "date": "2028-02-27",
+      "name": "Ramzan Id (tentative)",
+      "tentative": true,
+      "wish": "Eid Mubarak!",
+      "priority": 100
+    },
+    {
+      "id": "64a1fbbfe0ddb97027e9",
+      "date": "2028-03-11",
+      "name": "Holi",
+      "tentative": false,
+      "wish": "Happy Holi!",
+      "priority": 100
+    },
+    {
+      "id": "3794b424172656fcb4e5",
+      "date": "2028-03-27",
+      "name": "Gudi Padwa",
+      "tentative": false,
+      "wish": "Happy Gudi Padwa!",
+      "priority": 80
+    },
+    {
+      "id": "b65d2cf154ea7bfd993d",
+      "date": "2028-03-27",
+      "name": "Ugadi",
+      "tentative": false,
+      "wish": "Happy Ugadi!",
+      "priority": 80
+    },
+    {
+      "id": "4004ae82a1f107d7af16",
+      "date": "2028-04-03",
+      "name": "Rama Navami",
+      "tentative": false,
+      "wish": "Happy Ram Navami!",
+      "priority": 90
+    },
+    {
+      "id": "c146fdf229936fba8f3f",
+      "date": "2028-04-07",
+      "name": "Mahavir Jayanti",
+      "tentative": false,
+      "wish": "Happy Mahavir Jayanti!",
+      "priority": 90
+    },
+    {
+      "id": "6bbcb2b9bbcb64f98d67",
+      "date": "2028-04-14",
+      "name": "Ambedkar Jayanti",
+      "tentative": false,
+      "wish": "Honouring Dr. B. R. Ambedkar.",
+      "priority": 85
+    },
+    {
+      "id": "44f9d9a71490c68b5727",
+      "date": "2028-04-14",
+      "name": "Good Friday",
+      "tentative": false
+    },
+    {
+      "id": "e8502e27ceeacf70758a",
+      "date": "2028-05-06",
+      "name": "Bakrid (tentative)",
+      "tentative": true,
+      "wish": "Eid Mubarak!",
+      "priority": 100
+    },
+    {
+      "id": "3999cf7bfb2186340573",
+      "date": "2028-06-04",
+      "name": "Muharram/Ashura (tentative)",
+      "tentative": true
+    },
+    {
+      "id": "ba5365df32252346394e",
+      "date": "2028-06-24",
+      "name": "Rath Yatra",
+      "tentative": false,
+      "wish": "Happy Rath Yatra!",
+      "priority": 95
+    },
+    {
+      "id": "c53fa27961513b39a2ff",
+      "date": "2028-08-05",
+      "name": "Raksha Bandhan",
+      "tentative": false,
+      "wish": "Happy Raksha Bandhan!",
+      "priority": 90
+    },
+    {
+      "id": "011aabad471e7fd83841",
+      "date": "2028-08-13",
+      "name": "Janmashtami",
+      "tentative": false,
+      "wish": "Happy Janmashtami!",
+      "priority": 90
+    },
+    {
+      "id": "c3ce2414f520ebe83dff",
+      "date": "2028-08-13",
+      "name": "Janmashtami (Smarta)",
+      "tentative": false,
+      "wish": "Happy Janmashtami!",
+      "priority": 80
+    },
+    {
+      "id": "92f7267c34f0a82d35b3",
+      "date": "2028-08-15",
+      "name": "Independence Day",
+      "tentative": false,
+      "wish": "Happy Independence Day!",
+      "priority": 95
+    },
+    {
+      "id": "45678ad6acb403611485",
+      "date": "2028-08-23",
+      "name": "Ganesh Chaturthi",
+      "tentative": false,
+      "wish": "Happy Ganesh Chaturthi!",
+      "priority": 90
+    },
+    {
+      "id": "4b39a41e31a339ea77de",
+      "date": "2028-09-01",
+      "name": "Onam",
+      "tentative": false,
+      "wish": "Happy Onam!",
+      "priority": 90
+    },
+    {
+      "id": "cf79df1476ce07e34446",
+      "date": "2028-09-19",
+      "name": "First Day of Sharad Navratri",
+      "tentative": false,
+      "wish": "Happy Navratri!",
+      "priority": 85
+    },
+    {
+      "id": "6aec19c59bb9d9c297c7",
+      "date": "2028-09-24",
+      "name": "First Day of Durga Puja Festivities",
+      "tentative": false,
+      "wish": "Happy Durga Puja!",
+      "priority": 85
+    },
+    {
+      "id": "39e49bb3983ad1694f84",
+      "date": "2028-09-27",
+      "name": "Dussehra",
+      "tentative": false,
+      "wish": "Happy Dussehra!",
+      "priority": 95
+    },
+    {
+      "id": "4da2efe869ae87062255",
+      "date": "2028-10-02",
+      "name": "Mahatma Gandhi Jayanti",
+      "tentative": false,
+      "wish": "Honouring Gandhi's message of peace.",
+      "priority": 85
+    },
+    {
+      "id": "c81036cfdf913034be87",
+      "date": "2028-10-07",
+      "name": "Karaka Chaturthi",
+      "tentative": false,
+      "wish": "Happy Karwa Chauth!",
+      "priority": 85
+    },
+    {
+      "id": "774e091b928c60eea67c",
+      "date": "2028-10-17",
+      "name": "Diwali/Deepavali",
+      "tentative": false,
+      "wish": "Happy Diwali!",
+      "priority": 100
+    },
+    {
+      "id": "fabac3b6ed0026688ea2",
+      "date": "2028-10-19",
+      "name": "Bhai Duj",
+      "tentative": false,
+      "wish": "Happy Bhai Duj!",
+      "priority": 90
+    },
+    {
+      "id": "e69c8345ca96d8d4e33b",
+      "date": "2028-10-23",
+      "name": "Chhat Puja (Pratihar Sashthi/Surya Sashthi)",
+      "tentative": false,
+      "wish": "Happy Chhath Puja!",
+      "priority": 90
+    },
+    {
+      "id": "b3c693541f755262030d",
+      "date": "2028-11-24",
+      "name": "Guru Tegh Bahadur's Martyrdom Day",
+      "tentative": false
+    },
+    {
+      "id": "e74885bff8c9e4065f09",
+      "date": "2028-12-01",
+      "name": "Hazarat Ali's Birthday",
+      "tentative": false,
+      "wish": "Warm wishes on Hazrat Ali Jayanti!",
+      "priority": 75
+    },
+    {
+      "id": "609873b3001589bb5732",
+      "date": "2028-12-24",
+      "name": "Christmas Eve",
+      "tentative": false,
+      "wish": "Merry Christmas Eve!",
+      "priority": 85
+    },
+    {
+      "id": "ed78de69ca773898431e",
+      "date": "2028-12-25",
       "name": "Christmas",
       "tentative": false,
       "wish": "Merry Christmas!",
