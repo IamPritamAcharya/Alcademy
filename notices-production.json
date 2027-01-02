@@ -104,23 +104,11 @@
       "24136e5d7fa946718a5881ed",
       "9dbef6392d32f47a117a85aa"
     ],
-    "2027": []
-  },
-  "pending": {
-    "year": "2027",
-    "notices": [
-      {
-        "id": "8165a5da6a7261c021fd92cd",
-        "title": "Notice for Celebration of Graduation Day 2025-26 passout students...",
-        "date": "02-01-2027",
-        "url": "https://igitsarang.ac.in/assets/documents/notice/graduation_day_1798895418.pdf"
-      }
-    ],
-    "retained_ids": [
+    "2027": [
       "8165a5da6a7261c021fd92cd"
-    ],
-    "claim_until": "2027-01-02T18:50:51.375055+05:30"
+    ]
   },
+  "pending": null,
   "baseline_at": "2026-10-10T09:45:58.103544+05:30",
-  "last_notification_at": "2026-12-28T12:40:58.007101+05:30"
+  "last_notification_at": "2027-01-02T18:40:53.317814+05:30"
 }
